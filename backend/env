@@ -1,0 +1,22 @@
+DEBUG='True'
+
+DJANGO_SECRET_KEY='django-insecure-vnni_tbr=u@0!lr(jdbw^r1wzf2=c5wu*bsjyxjp^hnq(!q=$d'
+
+#DATABASE_URL=postgres://user:pass@127.0.0.1:5432/exit_exam_db
+# Format: postgres://USER:PASSWORD@HOST:PORT/NAME
+DATABASE_URL=postgres://user:pass@127.0.0.1:5432/exit_exam_db
+
+ALLOWED_HOSTS=localhost,127.0.0.1,.localhost,https://icakw-196-190-157-25.run.pinggy-free.link 
+
+CHAPA_URL=https://api.chapa.co/v1/transaction/initialize    
+
+CHAPA_SECRET_KEY='CHASECK_TEST-bKuvU22SEzM6nTtNLEIFzqGZpa3zLhg6'
+
+BASE_URL_DOMAIN=https://icakw-196-190-157-25.run.pinggy-free.link
+
+#BASE_URL_DOMAIN=http://ec2-51-20-150-131.eu-north-1.compute.amazonaws.com
+
+# --- CORS FOR REACT APP ---
+#CORS_ALLOWED_ORIGINS=http://localhost:5173,http://127.0.0.1:5173
+
+FRONTEND_BASE_DOMAIN=localhost:5173
