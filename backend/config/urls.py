@@ -90,7 +90,7 @@ router.register(r'owner/master-competencies', GlobalCompetencyViewSet, basename=
 
 class TestFunc(APIView):
     def get(self, request, *args, **kwargs):
-        return Response({"message": f"API is working {timezone.now()}"}, status=200)
+        return Response({"message": f"API is working Git Actions is working too {timezone.now()}"}, status=200)
 
 urlpatterns = [
     path('admin-a1b2c3d4e5f6g7h8/', admin.site.urls),
